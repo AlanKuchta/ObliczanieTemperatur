@@ -1,0 +1,16 @@
+﻿<Window x:Class="Temperatura_przeliczenia.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Temperatura_przeliczenia"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="Temperatura" TextAlignment="Center" FontSize="58" HorizontalAlignment="Center" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="800" Height="97"/>
+        <Button x:Name="NaCelsjusze" Content="Celsjusz Oblicz" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="44,200,0,0" Width="200" Height="100" FontSize="24" Click="NaCelsjusze_Click"/>
+        <Button x:Name="NaFarenheity" Content="Farenheit Oblicz" HorizontalAlignment="Left"  VerticalAlignment="Top" Margin="564,200,0,0"  Width="200" Height="100" FontSize="24" Click="NaFarenheity_Click"/>
+        <TextBlock x:Name="Wynik" HorizontalAlignment="Center" Margin="0,324,0,0"  TextWrapping="Wrap" Text="TextBlock"  VerticalAlignment="Top" Width="450" Height="100" FontSize="48"/>
+
+    </Grid>
+</Window>
